@@ -12,7 +12,7 @@ those systems without translation.
 ## Install
 
 ```sh
-npm install @bounded-systems/cas
+npx jsr add @bounded-systems/cas
 ```
 
 ## Usage
