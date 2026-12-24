@@ -1,5 +1,11 @@
 # @bounded-systems/cas
 
+## 0.1.2
+
+### Patch Changes
+
+- 4af6e21: Document the `BlobStore` port methods (`put`, `get`, `has`). No code change.
+
 ## 0.1.1
 
 ### Patch Changes
